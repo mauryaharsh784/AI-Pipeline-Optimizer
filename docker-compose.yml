@@ -1,0 +1,19 @@
+services:
+  server:
+    build: ./server
+    container_name: pipeline-optimizer-server
+    ports:
+      - '4000:4000'
+    environment:
+      - PORT=4000
+      - NODE_ENV=production
+    restart: unless-stopped
+
+  web:
+    build: .
+    container_name: pipeline-optimizer-web
+    ports:
+      - '8080:80'
+    depends_on:
+      - server
+    restart: unless-stopped

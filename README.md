@@ -5,6 +5,12 @@ A production-quality dashboard that demonstrates three things side by side: how 
 Dark, modern, and data-driven UI inspired by Vercel, Linear, and Stripe. Built with **React 19, Vite, TypeScript, Tailwind CSS, Express.js, and Node.js**.
 
 ---
+## 🌐 Live Demo
+
+🔗 **Production Website:** https://ai-pipeline-optimizer.vercel.app/
+
+---
+
 # 📸 Screenshots
 
 ## 🏠 Dashboard

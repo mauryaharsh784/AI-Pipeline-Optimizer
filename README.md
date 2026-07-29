@@ -389,7 +389,7 @@ Full Stack Developer | AI Enthusiast | AI Engineering
 
 ### Connect with Me
 
-- GitHub: https://github.com/mauryaharsh784
+- GitHub: https://github.com/mauryaharsh784/
 - LinkedIn: https://www.linkedin.com/in/harsh-vardhan-maurya/
 - Email: mauryaharsh784@gmail.com
 
